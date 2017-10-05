@@ -5,6 +5,7 @@
   - Programming Tools: IntelliJ, Eclipse, VS2013, sublime, notepad++, EditPlus, Python
   - Auxiliary Tools: Maven, Git
   - Server: IIS, Tomcat
-  - Useful Tools: AnyDesk, Lantern, PDF, BaiDuYun, 
+  - Romete Tools: MobaXterm, Xshell, AnyDesk
+  - Useful Tools: Lantern, PDF, BaiDuYun, Office
   - Communication Tools: Wx, QQ
   - Video: BaiDuYingYin, VLC
